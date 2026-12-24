@@ -30,7 +30,7 @@ public class Main extends Application {
         var canvas = new Canvas(300, 200);
         var g = canvas.getGraphicsContext2D();
 
-        canvas.setOnMouseEntered(e -> {
+        canvas.setOnMouseDragged(e -> {
             g.fillOval(e.getX() - 5, e.getY() - 5, 10, 10);
         });
 
